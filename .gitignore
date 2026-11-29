@@ -1,0 +1,26 @@
+# Local validation suite is not distributed.
+/tests/
+
+# Build artifacts and compiler reports.
+/Debug/
+/Release/
+/build/
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.d
+*.su
+*.cyclo
+
+# Local IDE state and temporary files.
+.metadata/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
